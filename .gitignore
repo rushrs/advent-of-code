@@ -1,0 +1,16 @@
+# Advent of Code puzzle inputs & text (per AoC guidelines)
+input.txt
+sample.txt
+puzzle.txt
+puzzle.html
+
+# OCaml build artifacts
+_build/
+*.cmi
+*.cmo
+*.cmx
+*.o
+a.out
+
+# macOS
+.DS_Store
